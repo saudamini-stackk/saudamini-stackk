@@ -1,16 +1,12 @@
-## Hi there 👋
+🎓 First-year **BTech CSE** student at **ITM Skills University**  
+💡 Interested in **medical technology** and healthcare innovation  
+🌍 Love **travelling**, exploring cultures & food  
+💻 Currently learning programming and building small projects  
 
-<!--
-**saudamini-stackk/saudamini-stackk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Skills & Tools
+- Python (beginner)
+- Git & GitHub  
+- VS Code  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Connect with me
+- 📧 Email: **2025.saudamini@isu.ac.in**
